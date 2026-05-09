@@ -1,5 +1,7 @@
 package main
 
+// File này là entry point của ứng dụng, khởi tạo database và server Gin.
+// Copilot-generated
 import (
 	db "project/go/tts/DB"
 	"project/go/tts/routes"

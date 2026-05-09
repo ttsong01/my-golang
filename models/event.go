@@ -1,5 +1,7 @@
 package models
 
+// File này định nghĩa struct Event và các phương thức CRUD cho sự kiện (events) trong cơ sở dữ liệu.
+// Copilot-generated
 // event.go nay la logic lien quan den viec luu tru csdl
 import (
 	db "project/go/tts/DB"
@@ -108,5 +110,35 @@ func (event Event) Delete() error {
 	defer stmt.Close()
 
 	_, err = stmt.Exec(event.ID)
+	return err
+}
+
+func (e *Event) Register(userID int64) error {
+	query := `
+	INSERT INTO registrations(user_id, event_id)
+	VALUES (?, ?)
+	`
+	stmt, err := db.DB.Prepare(query)
+	if err != nil {
+		return err
+	}
+	defer stmt.Close()
+
+	_, err = stmt.Exec(userID, e.ID)
+	return err
+}
+
+func (e *Event) CancelRegistration(userID int64) error {
+	query := `
+	DELETE FROM registrations
+	WHERE user_id = ? AND event_id = ?
+	`
+	stmt, err := db.DB.Prepare(query)
+	if err != nil {
+		return err
+	}
+	defer stmt.Close()
+
+	_, err = stmt.Exec(userID, e.ID)
 	return err
 }

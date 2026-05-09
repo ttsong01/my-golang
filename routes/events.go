@@ -1,3 +1,5 @@
+// File này chứa các handler cho các endpoint liên quan đến sự kiện (events), bao gồm CRUD operations.
+// Copilot-generated
 // chua cac ham xu li yeu cau lien quan den event
 package routes
 

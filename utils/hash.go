@@ -1,5 +1,7 @@
 package utils
 
+// File này chứa các hàm để hash và verify mật khẩu sử dụng bcrypt.
+// Copilot-generated
 import (
 	"golang.org/x/crypto/bcrypt"
 )

@@ -1,5 +1,7 @@
 package routes
 
+// File này chứa các handler cho authentication, bao gồm đăng ký và đăng nhập người dùng.
+// Copilot-generated
 import (
 	"net/http"
 	"project/go/tts/models"

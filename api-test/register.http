@@ -1,0 +1,2 @@
+POST http://localhost:8080/events/2/register
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InRlc3QxQGV4YW1wbGUuY29tIiwiZXhwIjoxNzc3MzUyNTY2LCJ1c2VySWQiOjJ9.mZK5hpxyVmF-M21Xc98yrU7ND5UxGvZ-8QL5dM-q-IA

@@ -1,5 +1,7 @@
 package models
 
+// File này định nghĩa struct User và các phương thức để quản lý người dùng, bao gồm lưu trữ và xác thực.
+// Copilot-generated
 import (
 	"errors"
 	db "project/go/tts/DB"

@@ -1,0 +1,2 @@
+DELETE http://localhost:8080/events/2/register
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InRlc3RAZXhhbXBsZS5jb20iLCJleHAiOjE3NzczNTI0MzYsInVzZXJJZCI6MX0.rkBrThSlNNK_ZzPUChkBLYyGpi9R-RxUfxpSN1qvtTs
